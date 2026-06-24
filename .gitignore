@@ -1,0 +1,21 @@
+﻿# Secrets - never commit these
+fahad-rag-sa-key.json
+*.json
+.env
+docker.env
+token.json
+credentials.json
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files
+data/
+
+# Logs
+*.log
