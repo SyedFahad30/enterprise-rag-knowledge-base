@@ -155,7 +155,7 @@ enterprise-rag-knowledge-base/
 
 ## Live Demo
 
-[Add your Cloud Run UI URL here after deployment]
+https://rag-app-599653404550.us-central1.run.app/
 
 ## Related Projects
 - [Project B → Multi-tool AI Agent with LangGraph](../rag-langgraph-agent)
